@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 1. En-tête (Header) -->
+    <header class="main-header">
+        <div class="logo-container">
+            <!-- Remplacer 'logo.png' par le chemin réel de l'image de votre logo -->
+            <img src="./image/logo.jpeg" alt="Le Teranga Royal Logo" class="restaurant-logo">
+            <div class="brand-text">
+            <h1 class="restaurant-name">Le Teranga Royal</h1>
+            <span class="restaurant-localisation-tag">Saint-Louis • Sénégal</span>
+            </div>
+        </div>
+        <button id="theme-toggle" class="theme-btn" aria-label="changer de théme">☀️</button>
+        <button class="menu-toggle" aria-label="Ouvrir le menu">☰</button>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#apropos">À propos</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#galerie">Galerie</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- 2. Section Accueil (Hero Banner de niveau professionnel) -->
+        <section id="accueil" class="hero-banner">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <span class="hero-badge">Restaurant Gastronomique</span>
+                <h2>L'accueil est notre tradition,<br><span class="highlight">la qualité notre passion</span></h2>
+                <p class="restaurant-intro">Découvrez l'excellence de la cuisine sénégalaise au cœur de Saint-Louis. Une immersion culinaire unique entre saveurs authentiques et hospitalité royale.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Réserver une table</a>
+                    <a href="#menu" class="btn btn-outline">Découvrir le Menu</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Section À propos (Avec intégration d'image) -->
+        <section id="apropos" class="about-section">
+            <div class="container">
+                <h2>Notre Histoire & Valeurs</h2>
+                <div class="about-wrapper">
+                    <div class="about-text-content">
+                        <article class="about-card">
+                            <h3>L'Histoire</h3>
+                            <p>Ancré dans l'histoire de Saint-Louis du Sénégal, Le Teranga Royal est né de la volonté de sublimer le patrimoine culinaire local. Notre établissement fait revivre les recettes traditionnelles avec une rigueur gastronomique contemporaine.</p>
+                        </article>
+                        <article class="about-card">
+                            <h3>Les Spécialités</h3>
+                            <p>Nous célébrons la richesse du fleuve et de l'océan à travers notre Thiéboudienne revisité, nos grillades aux épices de la Teranga, et nos jus locaux subtilement travaillés.</p>
+                        </article>
+                        <article class="about-card">
+                            <h3>Nos Valeurs</h3>
+                            <p>Cuisine Sénégalaise authentique, produits frais rigoureusement sélectionnés, et un sens inné du partage. Chaque plat raconte une histoire de convivialité et de passion.</p>
+                        </article>
+                    </div>
+                    <div class="about-image-container">
+                        <!-- Image illustrant le restaurant (ex: le pont Faidherbe ou la salle) -->
+                        <img src="./image/salle.jpg" alt="Ambiance Le Teranga Royal" class="about-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Section Menu -->
+        <section id="menu" class="menu-section">
+            <div class="container">
+                <h2>Notre Menu Étoilé</h2>
+                
+                <div class="menu-category">
+                    <h3>Entrées</h3>
+                    <div class="products-grid">
+                        <article class="dish-card">
+                            <img src="./image/galett.jpg" alt="">
+                            <div class="dish-info">
+                                <h4>Les Sticks de Mozzarella du Royal <span class="price">4 500 FCFA</span></h4>
+                                <p>De croustillants bâtonnets de fromage fondants et filants à la perfection, enrobés d'une chapelure dorée aux herbes. Servis chauds avec une sauce tomate marinara maison légèrement relevée.</p>
+                            </div>
+                        </article>
+                        <article class="dish-card">
+                            <img src="./image/CRTY.jpg" alt="">
+                            <div class="dish-info">
+                                <h4>Crevettes Citron-ail</Citron-ail> <span class="price">5 800 FCFA</span></h4>
+                                <p>De délicieuses crevettes sautées au beurre d'ail, relevées d'un filet de citron frais et de persil.</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="menu-category">
+                    <h3>Plats Principaux</h3>
+                    <div class="products-grid">
+                        <article class="dish-card">
+                            <img src="./image/senegalese 🇸🇳.jpg" alt="Thiéboudienne">
+                            <div class="dish-info">
+                                <h4>Thiéboudienne Penda Mbaye <span class="price">9 500 FCFA</span></h4>
+                                <p>Le riz au poisson emblématique de Saint-Louis, servi avec ses légumes fondants et son "boul diokh".</p>
+                            </div>
+                        </article>
+                        <article class="dish-card">
+                            <img src="./image/Chicken Satay with Peanut Sauce.jpg" alt="Chicken">
+                            <div class="dish-info">
+                                <h4>LES YAKITORIS CARAMÉLISÉS <span class="price">6 500 FCFA</span></h4>
+                                <p>L'incontournable grillade japonaise à partager. De savoureuses brochettes de poulet caramélisées à la flamme, sublimées par une sauce soja sucrée.</p>
+                            </div>
+                        </article>
+                         <article class="dish-card">
+                            <img src="./image/pois.jpg" alt="">
+                            <div class="dish-info">
+                                <h4> saumon AUX AGRUMES ET À L'AIL <span class="price">11 000 FCFA</span></h4>
+                                <p>Un filet de saumon noble saisi à la perfection, à la chaise tendre et fondante, nappé d'une réduction gourmande au beurre d'ail, jus de citron pressé et fines herbes fraîches.</p>
+                            </div>
+                        </article>
+                         <article class="dish-card">
+                            <img src="./image/viande.jpg" alt="">
+                            <div class="dish-info">
+                                <h4>LES TRAVERS DE VEAU GRILLÉS BBQ <span class="price"> 12 000 FCFA</span></h4>
+                                <p>De tendres côtes de veau cuites lentement au four puis grillées à la flamme, généreusement laqués d'une sauce barbecue maison fumée et caramélisée, parsemés de persil frais.</p>
+                            </div>
+                        </article>
+                         <article class="dish-card">
+                            <img src="./image/panéé.jpeg" alt="">
+                            <div class="dish-info">
+                                <h4>Poulets Panée Croustillants <span class="price">8 000 FCFA</span></h4>
+                                <p> Délicieux morceaux de poulet dorés et croustillants, préparés avec une panure savoureuse pour un plaisir garanti.</p>
+                            </div>
+                        </article>
+                         <article class="dish-card">
+                            <img src="./image/Ailes poulet.jpg" alt="">
+                            <div class="dish-info">
+                                <h4>Ailes de Poulet Croustillants  <span class="price">7 500 FCFA</span></h4>
+                                <p> De délicieuses ailes de poulet marinées aux épices, frites à la perfection pour une texture croustillante et un intérieur tendre. Servies avec des frites dorées et une sauce ketchup. Un plat gourmand idéal pour les amateurs de saveurs authentiques..</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="menu-category">
+                    <h3>Desserts</h3>
+                    <div class="products-grid">
+                        <article class="dish-card">
+                            <img src="./image/glace.jpeg" alt="Thiakry">
+                            <div class="dish-info">
+                                <h4>LA COUPE GLACÉE CHOCO-CERISE DU ROYAL <span class="price">4 000 FCFA</span></h4>
+                                <p>Deux généreuses boules de glace au chocolat onctueux, nappées d'un coulis de chocolat fondant, de crème chantilly aérienne, de fraises fraîches et de cerises confites.</p>
+                            </div>
+                        </article>
+                        <article class="dish-card">
+                            <img src="./image/fondant-choco.jpg" alt="Fondant Chocolat">
+                            <div class="dish-info">
+                                <h4>Fondant Chocolat-Mangue <span class="price">4 000 FCFA</span></h4>
+                                <p>Cœur coulant au chocolat noir, accompagné d'un coulis acidulé de mangues de saison.</p>
+                            </div>
+                        </article>
+                         <article class="dish-card">
+                            <img src="./image/Cheesecake de Chocolate.jpg" alt="Fondant Chocolat">
+                            <div class="dish-info">
+                                <h4>Fondant Chocolat-Mangue <span class="price">4 000 FCFA</span></h4>
+                                <p>Un délicieux cheesecake onctueux sur une base croquante, nappé de chocolat fondant et sublimé par une touche d'orange pour un équilibre parfait entre douceur et fraîcheur.</p>
+                            </div>
+                        </article>
+                        <article class="dish-card">
+                            <img src="./image/𝐴𝑙𝑙 𝑐𝑟𝑒𝑑𝑖𝑡𝑠 .jpg" alt="Fondant Chocolat">
+                            <div class="dish-info">
+                                <h4>Fondant Chocolat-Mangue <span class="price">4 000 FCFA</span></h4>
+                                <p></p>Crème glacée onctueuse façon pâte à biscuits, parsemée de généreux éclats de chocolat croquants et de morceaux de biscuits sablés. Une tentation ultra fondante.
+                            </div>
+                        </article>
+                        <article class="dish-card">
+                            <img src="./image/CAYT.jpg" alt="Fondant Chocolat">
+                            <div class="dish-info">
+                                <h4> Red Velvet<span class="price">5 000 FCFA</span></h4>
+                                <p>Biscuit velours rouge au subtil parfum de cacao, généreuse crème au fromage blanc, nappage miroir aux fruits rouges et éclats de fraises fraîches.</p>
+                            </div>
+                        </article>
+                        <article class="dish-card">
+                            <img src="./image/Choklet.jpg" alt="Fondant Chocolat">
+                            <div class="dish-info">
+                                <h4> Coupe Brownie Gourmand<span class="price">5 000 FCFA</span></h4>
+                                <p>Authentique brownie moelleux au chocolat noir intense, surmonté d'une boule de glace vanille, nappé d'un coulis de chocolat chaud et couronné de crème fouettée et d'éclats de noix croquantes.</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="menu-category">
+                    <h3>Boissons</h3>
+                    <div class="products-grid">
+                        <article class="dish-card">
+                            <img src="./image/bissap.jpeg" alt="Bissap">
+                            <div class="dish-info">
+                                <h4>Infusion Bissap Menthe <span class="price">1 500 FCFA</span></h4>
+                                <p>Jus traditionnel d'hibiscus fait maison, infusé aux feuilles de menthe fraîche.</p>
+                            </div>
+                        </article>
+                        <article class="dish-card">
+                            <img src="https://unsplash.com" alt="Bouye">
+                            <div class="dish-info">
+                                <h4>Jus de Bouye à l'Ananas <span class="price">2 000 FCFA</span></h4>
+                                <p>Nectar onctueux de pain de singe (fruit du baobab) marié à la douceur de l'ananas.</p>
+                            </div>
+                        </article>
+                        <article class="dish-card">
+                            <img src="./image/♔ Limonade ♔ Lemonade.jpg" alt="Bouye">
+                            <div class="dish-info">
+                                <h4> DOUCEUR KIWI-MENTHE<span class="price">3 000 FCFA</span></h4>
+                                <p> Un élixir ultra-frais associant la douceur du kiwi de saison, la vivacité du citron vert et le parfum de la menthe fraîche. Servi sur glace.</p>
+                            </div>
+                        </article>
+                        <article class="dish-card">
+                            <img src="./image/Jamu.jpg" alt="Bouye">
+                            <div class="dish-info">
+                                <h4> Jus de Gingembre et Curcuma du Royal<span class="price">3 500 FCFA</span></h4>
+                                <p>Une boisson artisanale hautement rafraîchissante et énergisante, mariant la puissance du gingembre frais pressé et la douceur ensoleillée du curcuma. Sublimée par une note acidulée de citron jaune et une touche de menthe fraîche.</p>
+                            </div>
+                        </article>
+                        <article class="dish-card">
+                            <img src="./image/Pineapple Juice.jpg" alt="Bouye">
+                            <div class="dish-info">
+                                <h4> JUS d'AnanaSs Royal<span class="price">3 500 FCFA</span></h4>
+                                <p>Une immersion tropicale intensément rafraîchissante, élaborée à partir d'ananas frais et juteux mûris au soleil. Un nectar naturellement sucré, onctueux et désaltérant, parfait pour accompagner vos plats.</p>
+                            </div>
+                        </article>
+                        <article class="dish-card">
+                            <img src="./image/orange.jpg" alt="Bouye">
+                            <div class="dish-info">
+                                <h4>Le Cocktail Sunrise du Royal<span class="price">3 500 FCFA</span></h4>
+                                <p>Un somptueux dégradé de couleurs exotiques mêlant la douceur du jus d'orange pressé à l'intensité fruitée d'un sirop de grenadine. Servi glacé et décoré d'une tranche d'orange fraîche et de menthe sauvage.</p>
+                            </div>
+                        </article>
+                        <article class="dish-card">
+                            <img src="./image/LUI.jpg" alt="Bouye">
+                            <div class="dish-info">
+                                <h4> NECTAR DE PAPAYE DU ROYAL —<span class="price">4 000 FCFA</span></h4>
+                                <p>Une escapade veloutée et intensément fruitée mettant à l'honneur la douceur de la papaye fraîche. Une texture onctueuse, naturellement sucrée et rehaussée d'une touche de menthe fraîche pour une finale tout en délicatesse.</p>
+                            </div>
+                        </article>
+                        <article class="dish-card">
+                            <img src="./image/Kiwi.jpg" alt="Bouye">
+                            <div class="dish-info">
+                                <h4>Frais Kiwi & Menthe <span class="price">4 000 FCFA</span></h4>
+                                <p> Un cocktail ultra-rafraîchissant aux éclats de kiwis frais mixés, sublimé par des notes de menthe ciselée et servi sur un lit de glace pilée. Un shot de fraîcheur acidulée</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 5. Galerie (Réalisée en CSS Grid robuste) -->
+        <section id="galerie" class="gallery-section">
+            <div class="container">
+                <h2>Galerie du Teranga Royal</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item"><img src="https://unsplash.com" alt="Salle de restauration supérieure"></div>
+                    <div class="gallery-item"><img src="https://unsplash.com" alt="Dressage d'un plat sénégalais"></div>
+                    <div class="gallery-item"><img src="./image/téléchargement.jpg" alt="Entrée raffinée"></div>
+                    <div class="gallery-item"><img src="./image/poulet grié.jpeg" alt="Plat signature"></div>
+                    <div class="gallery-item"><img src="./image/crevett grié.jpeg" alt="Dessert Thiakry"></div>
+                    <div class="gallery-item"><img src="./image/chawarma.jpeg" alt="Boisson locale premium"></div>
+                    <div class="gallery-item"><img src="./image/tacoss.jpeg" alt="Ambiance de table soirée"></div>
+                    <div class="gallery-item"><img src="./image/presentation.jpeg" alt="Cocktail de bienvenue Teranga"></div>
+                </div>
+            </div>
+        </section> 
+        <!-- 6. Section Témoignages (Avis clients avec photos) -->
+        <section class="testimonials-section">
+            <div class="container">
+                <h2>Avis de nos Invités</h2>
+                <div class="testimonials-grid">
+                    <blockquote class="testimonial-card">
+                        <div class="client-profile">
+                            <img src="https://unsplash.com" alt="Awa Diop" class="client-photo">
+                            <cite class="client-name">Awa Diop</cite>
+                        </div>
+                        <p class="comment">"Le meilleur Thiéboudienne de Saint-Louis ! L'accueil est d'une générosité incroyable, digne du nom Teranga Royal."</p>
+                    </blockquote>
+                    <blockquote class="testimonial-card">
+                        <div class="client-profile">
+                            <img src="https://unsplash.com" alt="Moussa Ndiaye" class="client-photo">
+                            <cite class="client-name">Moussa Ndiaye</cite>
+                        </div>
+                        <p class="comment">"Le cadre face au coucher de soleil rappelle la perfection du logo. Le Thiakry revisité est un chef-d'œuvre."</p>
+                    </blockquote>
+                    <blockquote class="testimonial-card">
+                        <div class="client-profile">
+                            <img src="https://unsplash.com" alt="Elena Roche" class="client-photo">
+                            <cite class="client-name">Elena Roche</cite>
+                        </div>
+                        <p class="comment">"Une expérience gastronomique inoubliable au Sénégal. Le personnel est attentionné et les saveurs sont d'une grande finesse."</p>
+                    </blockquote>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Section Formulaire de contact (Structure Grid Professionnelle) -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <h2>Demande de Réservation Royale</h2>
+                
+                <!-- Zone d'affichage du message de succès JavaScript -->
+                <div id="form-message" class="hidden-message"></div>
+
+                <form id="booking-form" novalidate>
+                    <div class="form-grid-layout">
+                        <div class="form-group">
+                            <label for="nom">Nom *</label>
+                            <input type="text" id="nom" name="nom" placeholder="Ex: Diop" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="prenom">Prénom *</label>
+                            <input type="text" id="prenom" name="prenom" placeholder="Ex: Awa" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Adresse Email *</label>
+                            <input type="email" id="email" name="email" placeholder="Ex: awa@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="tel">Numéro de Téléphone *</label>
+                            <input type="tel" id="tel" name="tel" placeholder="Ex: +221 77..." required>
+                        </div>
+                        <div class="form-group">
+                            <label for="convives">Nombre de convives *</label>
+                            <input type="number" id="convives" name="convives" min="1" max="30" placeholder="Ex: 2" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="date">Date souhaitée *</label>
+                            <input type="date" id="date" name="date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="heure">Heure de réception *</label>
+                            <input type="time" id="heure" name="heure" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="message">Instructions ou demandes spéciales</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Écrivez vos préférences ici..."></textarea>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">Confirmer la Réservation</button>
+                        <button type="reset" class="btn btn-secondary">Réinitialiser</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- 8. Section Pied de page (Footer complet avec horaires et réseaux) -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <h3>Le Teranga Royal</h3>
+                <p class="footer-slogan">L'accueil est notre tradition, la qualité notre passion.</p>
+                <p class="footer-location">📍 Quartier Fleuve, Île de Saint-Louis, Sénégal</p>
+            </div>
+            <div class="footer-contact-info">
+                <h3>Contact & Réservations</h3>
+                <p>📞 +221 33 961 XX XX</p>
+                <p>📱 +221 77 XXX XX XX</p>
+                <p>✉️ contact@leterangaroyal.sn</p>
+            </div>
+            <div class="footer-hours">
+                <h3>Horaires d'ouverture</h3>
+                <p>Lundi - Samedi : 12h00 - 15h00 / 19h00 - 23h00</p>
+                <p>Dimanche : 12h00 - 17h00 (Brunch Royal)</p>
+            </div>
+            <div class="footer-socials">
+                <h3>Suivez l'Expérience</h3>
+                <div class="social-links">
+                    <a href="#">Facebook</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">TripAdvisor</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Le Teranga Royal - Saint-Louis. Tous droits réservés.</p>
+        </div>
+    </footer>
+    <script src="style.js"></script>
+</body>
+</html>

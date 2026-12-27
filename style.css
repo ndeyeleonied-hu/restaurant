@@ -1,0 +1,921 @@
+/* ==========================================================================
+   1. RESET, POLICES ET BASES
+   ========================================================================== */
+:root {
+    --gold-primary: #d4af37;
+    --gold-dark: #aa882c;
+    --dark-bg: #121212;
+    --card-bg: #1e1e1e;
+    --white: #ffffff;
+    --light-grey: #f7f7f7;
+    --text-muted: #aeaeae;
+    --transition-smooth: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-family: 'Montserrat', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    background-color: #fafafa;
+}
+
+body {
+    line-height: 1.6;
+    background-color: ;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 80px 0;
+}
+
+/* Titres globaux avec soulignement doré */
+h2 {
+    text-align: center;
+    font-size: 2.6rem;
+    margin-bottom: 50px;
+    color: #111;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+h2::after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 3px;
+    background: var(--gold-primary);
+    margin: 15px auto 0;
+}
+
+
+/* ==========================================================================
+   2. BOUTONS STYLISÉS (EFFETS HOVER ET TRANSITIONS)
+   ========================================================================== */
+.btn {
+    display: inline-block;
+    padding: 14px 32px;
+    text-decoration: none;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+    border-radius: 4px;
+    transition: var(--transition-smooth);
+    cursor: pointer;
+    border: none;
+}
+
+.btn-primary {
+    background-color: var(--gold-primary);
+    color: var(--white);
+}
+
+.btn-primary:hover {
+    background-color: var(--gold-dark);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(212, 175, 55, 0.4);
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: var(--white);
+    border: 2px solid var(--white);
+}
+
+.btn-outline:hover {
+    background-color: var(--white);
+    color: var(--dark-bg);
+    transform: translateY(-3px);
+}
+
+.btn-secondary {
+    background-color: #e0e0e0;
+    color: #333;
+}
+
+.btn-secondary:hover {
+    background-color: #cdcdcd;
+}
+
+
+/* ==========================================================================
+   3. EN-TÊTE (HEADER) & NAVIGATION
+   ========================================================================== */
+.main-header {
+    background-color: var(--dark-bg);
+    color: var(--white);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 3px solid var(--gold-primary);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.restaurant-logo {
+    height: 70px;
+    width: 70px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid var(--gold-primary) ;
+    background-color: transparent;
+}
+
+.restaurant-name {
+    font-size: 1.8rem;
+    color: var(--gold-primary);
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    line-height: 1.1;
+    margin-bottom: 2px;
+}
+.restaurant-location-tag {
+    color: var(--white);
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 3px; /* Espacement élégant des lettres */
+    font-weight: 500;
+    opacity: 0.9;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: var(--white);
+    font-size: 2.2rem;
+    cursor: pointer;
+}
+
+.main-nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.main-nav a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: var(--transition-smooth);
+}
+
+.main-nav a:hover {
+    color: var(--gold-primary);
+}
+/* Style du bouton de changement de thème */
+.theme-btn {
+    background: none;
+    border: none;
+    font-size: 1.4rem;
+    cursor: pointer;
+    padding: 8px;
+    transition: var(--transition-smooth);
+    margin-left: auto; /* Aligne le bouton à côté du menu burger sur mobile */
+    margin-right: 15px;
+}
+
+.theme-btn:hover {
+    transform: scale(1.15);
+}
+/* ==========================================================================
+   VARIABLES ET CLASSES DU THÈME CLAIR (INVERSION DE COULEURS)
+   ========================================================================== */
+body.light-theme {
+    background-color: #ffffff;
+    color: #222222;
+}
+
+/* Modification des sections sombres d'origine en mode clair */
+body.light-theme .about-section,
+body.light-theme .contact-section {
+    background-color: #f4f5f7;
+}
+
+body.light-theme .about-card,
+body.light-theme .dish-card,
+body.light-theme #booking-form {
+    background-color: #ffffff;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+body.light-theme h2,
+body.light-theme .about-card h3,
+body.light-theme .dish-info h4 {
+    color: #111111;
+}
+
+/* Inversion de la section témoignages */
+body.light-theme .testimonials-section {
+    background-color: #f9f9f9;
+    color: #333333;
+}
+
+body.light-theme .testimonials-section h2 {
+    color: #111111;
+}
+
+body.light-theme .testimonial-card {
+    background-color: #ffffff;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+body.light-theme .comment {
+    color: #555555;
+}
+
+/* Ajustement du formulaire en mode clair */
+body.light-theme label {
+    color: #333333;
+}
+
+body.light-theme input, 
+body.light-theme textarea {
+    background-color: #ffffff;
+    border: 1px solid #cccccc;
+    color: #222222;
+}
+
+
+
+/* ==========================================================================
+   4. SECTION ACCUEIL (HERO BANNER)
+   ========================================================================== */
+.hero-banner {
+    position: relative;
+    background: url('./image/pont.jpg') no-repeat center center/cover;
+    height: 95vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: var(--white);
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.65));
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 850px;
+    padding: 0 20px;
+}
+
+.hero-badge {
+    color: var(--gold-primary);
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    font-weight: 700;
+    display: inline-block;
+    margin-bottom: 20px;
+    font-size: 1rem;
+}
+
+.hero-content h2 {
+    font-size: 3.8rem;
+    color: var(--white);
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.hero-content h2::after {
+    display: none;
+}
+
+.hero-content .highlight {
+    color: var(--gold-primary);
+}
+
+.restaurant-intro {
+    font-size: 1.3rem;
+    color: #e0e0e0;
+    margin-bottom: 40px;
+    font-weight: 300;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+
+/* ==========================================================================
+   5. SECTION À PROPOS (AVEC INTEGRATION IMAGE ET FLEX/GRID)
+   ========================================================================== */
+.about-section {
+    background-color: var(--light-grey);
+}
+
+.about-wrapper {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+}
+
+.about-text-content {
+    flex: 1;
+}
+
+.about-card {
+    background: var(--white);
+    padding: 30px;
+    border-radius: 6px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+    border-left: 4px solid var(--gold-primary);
+    transition: var(--transition-smooth);
+}
+
+.about-card:hover {
+    transform: translateX(5px);
+}
+
+.about-card h3 {
+    margin-bottom: 12px;
+    color: #111;
+    font-size: 1.3rem;
+}
+
+.about-image-container {
+    flex: 1;
+    height: 500px;
+}
+
+.about-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+
+/* ==========================================================================
+   6. SECTION MENU (EXPLOITATION GRID POUR LES PLATS)
+   ========================================================================== */
+.menu-category {
+    margin-bottom: 60px;
+}
+
+.menu-category h3 {
+    font-size: 1.8rem;
+    color: var(--gold-dark);
+    margin-bottom: 30px;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 8px;
+    text-transform: uppercase;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(480px, 1fr));
+    gap: 30px;
+}
+
+.dish-card {
+    display: flex;
+    background: var(--bg-cards);
+    color: var(text-main);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    transition: var(--transition-smooth);
+    
+}
+
+.dish-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+.dish-card img {
+    width: 170px;
+    height: 170px;
+    object-fit: cover;
+}
+
+.dish-info {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex-grow: 1;
+}
+
+.dish-info h4 {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.25rem;
+    margin-bottom: 10px;
+    color: #111;
+}
+
+.price {
+    color: var(--gold-dark);
+    font-weight: 700;
+}
+
+
+/* ==========================================================================
+   7. SECTION GALERIE VISUELLE (CSS GRID ROBUSTE)
+   ========================================================================== */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.gallery-item {
+    overflow: hidden;
+    border-radius: 8px;
+    height: 240px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.08);
+}
+
+
+/* ==========================================================================
+   8. SECTION TÉMOIGNAGES (AVIS CLIENTS AVEC PHOTOS)
+   ========================================================================== */
+.testimonials-section {
+    background-color: var(--dark-bg);
+    color: var(--white);
+}
+
+.testimonials-section h2 {
+    color: var(--white);
+}
+
+.testimonials-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.testimonial-card {
+    flex: 1 1 calc(33.333% - 20px);
+    background: var(--card-bg);
+    padding: 35px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.client-profile {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.client-photo {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--gold-primary);
+}
+
+.client-name {
+    color: var(--gold-primary);
+    font-weight: 700;
+    font-size: 1.1rem;
+    font-style: normal;
+}
+
+.comment {
+    font-style: italic;
+    color: #d0d0d0;
+}
+
+/* ==========================================================================
+   9. FORMULAIRE DE CONTACT ET RÉSERVATION PROFESSIONNEL (COMPLET)
+   ========================================================================== */
+.contact-section {
+    background-color: var(--light-grey);
+}
+
+#booking-form {
+    background: var(--white);
+    padding: 50px;
+    border-radius: 10px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.06);
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* Grille principale pour aligner les champs sur 2 colonnes */
+.form-grid-layout {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+/* Structure de chaque bloc (Label + Input) */
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Force la zone de message à prendre toute la largeur des 2 colonnes */
+.form-group.full-width {
+    grid-column: span 2;
+    margin-top: 25px;
+}
+
+/* Style des étiquettes (Textes au-dessus des champs) */
+label {
+    margin-bottom: 9px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: #d4af37;
+}
+
+/* Style des champs de saisie et de la zone de texte */
+input, textarea {
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+    background-color: #fafafa;
+    width: 100%; /* S'assure que le champ remplit sa zone */
+    font-family: inherit;
+    transition: var(--transition-smooth);
+}
+
+/* Effet visuel quand le client clique dans un champ */
+input:focus, textarea:focus {
+    outline: none;
+    border-color: var(--gold-primary);
+    background-color: var(--white);
+    box-shadow: 0 0 8px rgba(212, 175, 55, 0.2);
+}
+
+/* Alignement des boutons Envoyer et Réinitialiser */
+.form-actions {
+    display: flex;
+    gap: 20px;
+    justify-content: flex-end;
+    margin-top: 30px;
+}
+
+/* Style des messages de notification JavaScript (Succès / Erreur) */
+.hidden-message {
+    display: none;
+    padding: 15px;
+    margin-bottom: 30px;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: 700;
+}
+
+.success-message {
+    display: block !important;
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.error-message {
+    display: block !important;
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+/* ==========================================================================
+   10. PIED DE PAGE STRUCTURÉ (FOOTER COMPLET)
+   ========================================================================== */
+.main-footer {
+    background-color: #0b0b0b;
+    color: #b0b0b0;
+    padding-top: 60px;
+    border-top: 4px solid var(--gold-primary);
+}
+
+/* Grille flexible pour répartir les 4 colonnes d'informations */
+.footer-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 40px;
+    padding-bottom: 50px;
+}
+
+/* Dimensionnement de chaque bloc du footer */
+.footer-brand, 
+.footer-contact-info, 
+.footer-hours, 
+.footer-socials {
+    flex: 1 1 220px;
+}
+
+/* Style des titres de colonnes */
+.footer-grid h3 {
+    color: var(--white);
+    margin-bottom: 20px;
+    font-size: 1.2rem;
+    position: relative;
+    padding-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Petite ligne dorée sous chaque titre de colonne */
+.footer-grid h3::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 35px;
+    height: 2px;
+    background-color: var(--gold-primary);
+}
+
+/* Style spécifique pour le slogan textuel */
+.footer-slogan {
+    font-style: italic;
+    margin-bottom: 15px;
+    color: #8c8c8c;
+    font-size: 0.95rem;
+}
+
+/* Espacement des lignes de texte dans les colonnes */
+.footer-grid p {
+    margin-bottom: 10px;
+    font-size: 0.95rem;
+}
+
+/* Alignement vertical des liens de réseaux sociaux */
+.social-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Style et transition sur les liens du footer */
+.social-links a {
+    color: var(--gold-primary);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: var(--transition-smooth);
+}
+
+/* Effet Hover : le lien change de couleur et glisse légèrement vers la droite */
+.social-links a:hover {
+    color: var(--white);
+    padding-left: 6px;
+}
+
+/* Bandeau inférieur pour le Copyright */
+.footer-bottom {
+    background: #050505;
+    text-align: center;
+    padding: 25px 0;
+    font-size: 0.9rem;
+    color: #666;
+    border-top: 1px solid #1a1a1a;
+}
+/* ==========================================================================
+   11. ADAPTATION RESPONSIVE COMPLÈTE (MEDIA QUERIES)
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   A. ÉCRANS INTERMÉDIAIRES (Tablettes et ordinateurs portables < 1024px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 1024px) {
+    /* Section À Propos : Passage en colonne simple */
+    .about-wrapper {
+        flex-direction: column;
+        gap: 40px;
+    }
+    
+    .about-image-container {
+        width: 100%;
+        height: 400px; /* Réduction de la hauteur de l'image de présentation */
+    }
+
+    .about-card {
+        margin-bottom: 20px;
+    }
+}
+
+/* --------------------------------------------------------------------------
+   B. GRANDES TABLETTES ET AFFICHAGES CONDENSÉS (< 850px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 850px) {
+    /* Titres globaux : Réduction de la taille pour éviter les coupures */
+    h2 {
+        font-size: 2rem;
+        margin-bottom: 35px;
+    }
+
+    /* Section Menu : Les cartes de plats passent sur 1 seule colonne */
+    .products-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .dish-card {
+        max-width: 100%;
+    }
+
+    /* Section Témoignages : Les avis clients s'empilent verticalement */
+    .testimonials-grid {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .testimonial-card {
+        flex: 1 1 100%;
+    }
+
+    /* Section Formulaire : Passage sur 1 seule colonne pour faciliter la saisie */
+    .form-grid-layout {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .form-group.full-width {
+        grid-column: span 1;
+        margin-top: 0;
+    }
+
+    #booking-form {
+        padding: 30px 20px;
+    }
+
+    .form-actions {
+        flex-direction: column-reverse; /* Met le bouton principal au-dessus */
+        gap: 10px;
+    }
+
+    .form-actions .btn {
+        width: 100%; /* Les boutons prennent toute la largeur sur mobile */
+    }
+}
+
+/* --------------------------------------------------------------------------
+   C. APPAREILS MOBILES (Smartphones et Tablettes en mode Portrait < 768px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 768px) {
+    /* Container global : Réduction des marges internes */
+    .container {
+        padding: 50px 0;
+    }
+
+    /* Header : Autorise le retour à la ligne pour le menu burger */
+    .main-header {
+        flex-wrap: wrap;
+        padding: 15px 20px;
+    }
+
+    /* Logo et Textes : Légère réduction pour gagner de la place */
+    .restaurant-logo {
+        height: 55px;
+        width: 55px;
+    }
+
+    .restaurant-name {
+        font-size: 1.4rem;
+    }
+
+    .restaurant-location-tag {
+        font-size: 0.75rem;
+        letter-spacing: 2px;
+    }
+
+    /* Menu Burger : Affichage du bouton de contrôle */
+    .menu-toggle {
+        display: block;
+    }
+
+    /* Navigation : Devient un menu déroulant vertical masqué par défaut */
+    .main-nav {
+        display: none;
+        width: 100%;
+        position: absolute;
+        top: 88px; /* S'aligne pile sous la bordure du header */
+        left: 0;
+        background-color: var(--dark-bg);
+        border-bottom: 3px solid var(--gold-primary);
+        box-shadow: 0 10px 15px rgba(0,0,0,0.4);
+    }
+
+    /* Classe JavaScript active : Déclenche l'ouverture du menu déroulant */
+    .main-nav.active {
+        display: block;
+    }
+
+    .main-nav ul {
+        flex-direction: column;
+        padding: 25px;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .main-nav a {
+        display: block;
+        padding: 10px 0;
+        font-size: 1.1rem;
+    }
+
+    /* Section Accueil (Hero) : Ajustement du texte */
+    .hero-banner {
+        height: auto;
+        min-height: 85vh;
+        padding: 100px 20px 60px;
+    }
+
+    .hero-content h2 {
+        font-size: 2.2rem;
+    }
+
+    .restaurant-intro {
+        font-size: 1.1rem;
+        margin-bottom: 30px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+    }
+
+    /* Cartes des Plats : Alignement vertical de l'image et des infos */
+    .dish-card {
+        flex-direction: column;
+    }
+
+    .dish-card img {
+        width: 100%;
+        height: 200px;
+    }
+
+    .dish-info {
+        padding: 20px;
+    }
+
+    /* Galerie : Passage à 2 colonnes sur les petits écrans */
+    .gallery-grid {
+        grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+        gap: 10px;
+    }
+
+    .gallery-item {
+        height: 160px;
+    }
+
+    /* Footer : Les colonnes s'empilent naturellement à 100% de largeur */
+    .footer-grid {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .footer-brand, 
+    .footer-contact-info, 
+    .footer-hours, 
+    .footer-socials {
+        flex: 1 1 100%;
+    }
+}
